@@ -6,9 +6,8 @@ website:
   title: "Ajlapi_web"
   navbar:
     left:
-      - href: index.qmd
+      - href: about.qmd
         text: Home
-      - about.qmd
       - tutorial_blog.qmd
       - data_acquisition_blog.qmd
       - book_report.qmd

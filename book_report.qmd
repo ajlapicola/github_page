@@ -1,0 +1,41 @@
+# CO-INTELLIGENCE 
+By Ethan Mollick
+
+Within *Co-Intelligence*, Ethan Mollick introduces the complexities of working with AI. He compares our relationship with AI to that of a centaur or a cyborg. Mollick writes, “Centaur work has a clear line between person and machine, like the clear line between the human torso and horse body of the mythical centaur. It depends on a strategic division of labor switching between AI and human tasks, allocating responsibilities based on the strengths and capabilities of each entity” (136). He then contrasts this relationship with another type, writing, “Cyborgs blend machine and person, integrating the two deeply. Cyborgs don’t just delegate tasks; they intertwine their efforts with AI” (137). These analogies show that working with AI can take different forms, and that neither approach is necessarily better in every situation. Instead, each has its own uses. Mollick’s distinction offers a way to think about how we can work with AI while still relying on our own judgment.
+
+## Learning to Work with AI
+
+This balance between using AI and relying on it runs throughout *Co-Intelligence*. In Chapter 3, Mollick introduces four rules for AI use that serve as recurring themes throughout his book. I want to focus on the first two:
+
+1. Always invite AI to the table.
+2. Be the human in the loop.
+
+Together, these rules help guide our relationships with AI.
+
+The first principle focuses on learning to use AI. Mollick encourages us to experiment with AI across a wide variety of tasks. If you are unsure whether AI would be helpful for a task, give it a prompt and see how it performs. By consistently experimenting with AI, we can gain a better understanding of which tasks it excels at and which require additional support.
+
+The second principle balances the first. Mollick explains that we must be directly involved in any work we use AI for. It may be easy to see AI perform well on one task and assume it will perform just as well on another, but that assumption is dangerous. AI has weaknesses. As humans in the loop, we can help catch mistakes and provide oversight that steers AI in a positive direction. How do these rules apply to the use of AI in data science?
+
+## AI in the Data Science Process
+
+I have seen these principles show up throughout the entire data science process. Across a project, data scientists encounter several challenges, each requiring decisions that can affect the project’s findings. For these reasons, AI can be a valuable tool for approaching challenges in an informed and responsible way. However, as Mollick explains, it is for these same reasons that responsible data scientists cannot offload the various steps of a project to AI without careful collaboration and oversight.
+
+One area of the data science process where responsible AI use can be helpful is data preparation and acquisition. At the core of data science is the idea that we can use data to answer questions and provide meaningful information to guide our actions. Often, the data we rely on has been collected by someone else, but finding appropriate data can be tricky. AI can be a useful tool for finding datasets with the specifications we need. I have personal experience using AI to find data sources. By giving AI clear constraints and context, I can ask it to search many sources, performing a task that might otherwise be difficult for one individual. We can monitor, guide, and supervise its work. In this way, we can create a positive working relationship with AI that emphasizes efficiency and accuracy in the data science process.
+
+Similarly, AI can be useful in the analytical side of data science. As Mollick proposes, using AI as a sounding board to bounce ideas off can be helpful during analysis. AI can help identify flaws or concerns in an analysis and propose ways to make it more sound. It can also be useful for brainstorming data-modeling methods. In this way, context-driven conversations with AI that align with Mollick’s rules can help us produce sound analyses. Interpretation is another stage where this balance matters: AI can help identify patterns or suggest explanations, but data scientists must decide whether those explanations are supported by the data and communicate the results’ uncertainty and limits.
+
+These are two of many ways that following Mollick’s rules for AI use can help throughout the data science process. In many other parts of the process, learning to create a positive and interactive relationship with AI can benefit an entire project.
+
+## Knowing When to Pause
+
+I have seen the benefits of working with AI in accordance with Mollick’s rules. However, I do see potential pitfalls that someone might encounter while trying to use AI responsibly. I am a little hesitant to accept the charge to “always invite AI to the table” at face value. I think the phrase has a deeper, beneficial meaning: experiment with AI and explore the ways it can support your work. I worry that some might interpret this rule as a reason to ask AI for help with almost everything they do. There is value in spending time struggling through tasks on our own and finding solutions for ourselves. These opportunities may be cut short if we learn to turn to AI as our first response. However, Mollick’s second rule helps address this concern. We need to be the “human in the loop,” ensuring that we do not remove our insights and judgment from the process.
+
+Overall, I will remember the lessons I learned from *Co-Intelligence*. The book has helped me think about how to create a beneficial relationship with AI. Whether that means working as a “centaur” or a “cyborg,” creating a partnership with AI requires guidelines like the ones Mollick describes. His first two rules suggest that we should invite AI to the table while remaining in the loop. I have used these principles in the data science process and will continue to use them throughout my life.
+
+
+### Reference
+Mollick, Ethan. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.
+
+
+
+

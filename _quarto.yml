@@ -11,6 +11,7 @@ website:
       - about.qmd
       - tutorial_blog.qmd
       - data_acquisition_blog.qmd
+      - book_report.qmd
 
 format:
   html:

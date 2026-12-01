@@ -98,13 +98,6 @@
     "text": "Full-time Representative\n\nOversaw 16 volunteers at a time, created goals with them and conducted training\nTrained 5 leadership volunteers in their new roles and responsibilities.\nWorked 12+ hour days, 6 days a week because I was passionate about the organization."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Ajlapi_web",
-    "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
-  },
-  {
     "objectID": "book_report.html",
     "href": "book_report.html",
     "title": "CO-INTELLIGENCE",
@@ -131,5 +124,12 @@
     "title": "CO-INTELLIGENCE",
     "section": "",
     "text": "I have seen the benefits of working with AI in accordance with Mollick’s rules. However, I do see potential pitfalls that someone might encounter while trying to use AI responsibly. I am a little hesitant to accept the charge to “always invite AI to the table” at face value. I think the phrase has a deeper, beneficial meaning: experiment with AI and explore the ways it can support your work. I worry that some might interpret this rule as a reason to ask AI for help with almost everything they do. There is value in spending time struggling through tasks on our own and finding solutions for ourselves. These opportunities may be cut short if we learn to turn to AI as our first response. However, Mollick’s second rule helps address this concern. We need to be the “human in the loop,” ensuring that we do not remove our insights and judgment from the process.\nOverall, I will remember the lessons I learned from Co-Intelligence. The book has helped me think about how to create a beneficial relationship with AI. Whether that means working as a “centaur” or a “cyborg,” creating a partnership with AI requires guidelines like the ones Mollick describes. His first two rules suggest that we should invite AI to the table while remaining in the loop. I have used these principles in the data science process and will continue to use them throughout my life.\n\n\nMollick, Ethan. Co-Intelligence: Living and Working with AI. Portfolio, 2024."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ajlapi_web",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
   }
 ]
